@@ -1,6 +1,12 @@
 import joblib
 import streamlit as st
 
+st.set_page_config(
+    page_title="Fake News Detector",
+    page_icon="📰",
+    layout="centered"
+)
+
 vectorization = joblib.load('vectorizer.jb')
 modal_LR = joblib.load('model_LR.jb')
 
@@ -15,10 +21,13 @@ if st.button("Check"):
         prediction = modal_LR.predict(transformed_input)
 
         if prediction[0] == 1:
-            st.success("The news is Real.")
+            st.success("✅ This news appears to be REAL.")
         else:
-            st.error("The news is Fake.")
+            st.error("❌ This news appears to be FAKE.")
     
     else:
         st.warning("Please enter some text to analyze. ")
+
+st.markdown("---")
+st.caption("Made by Amaan Ahmed")
         
