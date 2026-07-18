@@ -20,4 +20,5 @@ if st.button("Check"):
             st.error("The news is Fake.")
     
     else:
-        st.warning("Please enter some text to analyze.")
+        st.warning("Please enter some text to analyze. ")
+        
