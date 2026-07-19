@@ -98,11 +98,11 @@ if st.button("🔍 Analyze News"):
         st.markdown("---")
 
         if prediction[0] == 1:
-            st.success("✅ **Prediction:** REAL NEWS")
+            st.success("✅ REAL NEWS")
             st.balloons()
 
         else:
-            st.error("❌ **Prediction:** FAKE NEWS")
+            st.error("❌ FAKE NEWS")
 
 # ---------------- Footer ---------------- #
 st.markdown("---")
